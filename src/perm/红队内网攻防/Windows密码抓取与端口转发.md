@@ -252,6 +252,3 @@ custom_domains = frp.example.com
 
 ![image](./assets/image-20241108011624-j1o48bj.png)
 
-::: warning 声明
-本文仅用于授权的安全测试与教学环境，请勿对未授权目标进行测试。示例中的域名、口令均为占位值，请替换为实际环境配置。
-:::
